@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light;
+  --papier: #ffffff;
+  --tinte: #1f2422;
+  --leise: #5b6461;
+  --linie: #dfe4e2;
+  --akzent: #96204f; /* Rote Bete */
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 40rem;
+  padding: 2rem 1.25rem 5rem;
+  background: var(--papier);
+  color: var(--tinte);
+  font: 1.1875rem/1.6 system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+
+/* Silbentrennung nur für lange Titel, nicht im Rezepttext */
+h1, .rezeptliste a { hyphens: auto; }
+
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 1.5rem + 2.5vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+h2 {
+  margin: 2.75rem 0 0.75rem;
+  color: var(--akzent);
+  font-size: 1.375rem;
+  line-height: 1.3;
+}
+
+h3 { margin: 1.75rem 0 0.25rem; font-size: 1.1875rem; line-height: 1.3; }
+
+a { color: var(--akzent); }
+a:focus-visible { outline: 3px solid var(--akzent); outline-offset: 3px; }
+
+/* Übersicht */
+
+.uebersicht { padding-top: 1.5rem; }
+.einleitung { margin: 0 0 2.5rem; color: var(--leise); }
+
+.rezeptliste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--linie);
+}
+
+.rezeptliste li {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--linie);
+}
+
+.rezeptliste a {
+  flex: 1;
+  min-width: 0;
+  padding: 0.9rem 0;
+  font-size: 1.3125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.rezeptliste a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+.rezeptliste span { max-width: 40%; color: var(--leise); font-size: 1rem; text-align: right; }
+
+/* Rezeptseite */
+
+nav { margin-bottom: 1.5rem; font-size: 1rem; }
+nav a { display: inline-block; padding: 0.5rem 0; text-decoration: none; }
+nav a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+
+.angaben { display: flex; flex-wrap: wrap; margin: 0; color: var(--leise); }
+.angaben span:not(:last-child)::after { content: "·"; margin: 0 0.6em; }
+
+.rezept img { display: block; width: 100%; height: auto; margin: 1.75rem 0; border-radius: 6px; }
+
+.rezept ul { margin: 0; padding: 0; list-style: none; }
+.rezept ul li { padding: 0.45rem 0; border-bottom: 1px solid var(--linie); }
+
+.rezept ol { margin: 0; padding-left: 2.25rem; }
+.rezept ol li { margin-bottom: 1rem; padding-left: 0.25rem; }
+.rezept ol li::marker { color: var(--akzent); font-weight: 700; }

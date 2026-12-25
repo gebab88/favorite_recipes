@@ -1,0 +1,17 @@
+---
+layout: basis.njk
+---
+<nav><a href="/">← Alle Rezepte</a></nav>
+<main class="rezept">
+  <h1>{{ titel }}</h1>
+  {%- if portionen or zeit %}
+  <p class="angaben">
+    {%- if portionen %}<span>{{ portionen | portionen }}</span>{% endif %}
+    {%- if zeit %}<span>{{ zeit | zeit }}</span>{% endif -%}
+  </p>
+  {%- endif %}
+  {%- if bild %}
+  <img src="/bilder/{{ bild | urlencode }}" alt="{{ titel }}">
+  {%- endif %}
+  {{ content | safe }}
+</main>
