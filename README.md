@@ -1,4 +1,4 @@
-# Meine Lieblingsrezepte
+# Georgs Lieblingsrezepte
 
 Eine einfache Website, die aus einer Textdatei pro Rezept entsteht.
 
