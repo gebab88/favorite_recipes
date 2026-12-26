@@ -10,9 +10,9 @@ Für eine Springform mit 26 cm Durchmesser
 ### Keksboden
 
 - 250 g Haferkekse oder Vollkornkekse
-- 120 g Butter, nach Bedarf etwas mehr für die Form
+- 120 g Butter, nach Bedarf noch etwas zum Einfetten der Springform 
 
-### Creme
+### Füllung
 
 - 900 g Frischkäse
 - 200 g saure Sahne oder 200 g Schmand
@@ -24,11 +24,21 @@ Für eine Springform mit 26 cm Durchmesser
 
 ## Zubereitung
 
-1. Die Springform nach Bedarf einfetten. Zwei Streifen Alufolie kreuzweise auslegen, die Form in die Mitte stellen und die Folie rundherum am Rand hochdrücken. So bleibt die Form später im Wasserbad dicht.
-2. Den Ofen auf 150 Grad Ober-/Unterhitze (Umluft 130 Grad) vorheizen. Die Butter schmelzen. Die Kekse zerkleinern, dann mit der flüssigen Butter vermengen. Die Masse in der Form fest andrücken und 12 bis 15 Minuten in den Backofen stellen.
-3. Alle Zutaten für die Creme glatt verrühren, auf den vorgebackenen Boden geben und glatt streichen.
-4. Ein Backblech auf die mittlere Schiene schieben und die Form daraufstellen. Vorsichtig heißes Wasser auf das Blech gießen, bis die Form etwa 3 cm tief im Wasser steht. Den Kuchen rund 80 Minuten backen.
-5. Den Kuchen abkühlen lassen. Danach noch mehrere Stunden, am besten über Nacht, in den Kühlschrank stellen und erst dann aus der Form lösen.
+1. Ein Backpapier in den Boden der Springform einspannen. Den Ring der Spring nach Bedarf mit Butter einfetten, jedoch ist dies normalerweise nicht notwendig.
+
+2. Den Ofen auf 140 Grad Celsius Umluft vorheizen. 
+
+3. Die Butter erhitzen und schmelzen lassen. Die Kekse zerkleinern und dann mit der flüssigen Butter vermengen. 
+
+4. Die Masse in die Springform geben und ausbreiten. Nun die Masse mit einem Esslöffel andrücken und für 12 bis 15 Minuten in den Backofen stellen.
+
+5. Alle Zutaten für die Füllung vermengen und verrühren. Zuerst Eier, Zucker, Zitronen und Vanilleschoten. Daraufhin Frischkäse und Schmand hinzugeben. Zuletzt den Esslössel Mehl hinzugeben.  Die Masse auf den vorgebackenen Boden geben und glatt streichen.
+
+6. Ein Backblech auf die untere Schiene schieben und die Form daraufstellen. Vorsichtig heißes Wasser auf das Blech gießen und verteilen. Den Kuchen rund 80 Minuten backen.
+
+7. Den Kuchen für rund 2 - 3 Stunden bei geschlossenem Backofen weiterbacken bzw. abkühlen lassen. 
+
+8. Danach noch mehrere Stunden, am besten über Nacht, in den Kühlschrank stellen und erst dann aus der Form lösen.
 
 ## Tipps
 
