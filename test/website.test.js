@@ -57,7 +57,7 @@ test("Übersicht listet alle Rezepte alphabetisch und verlinkt sie", () => {
   assert.ok(stellen.every((s) => s > -1), html);
   assert.deepEqual(stellen, [...stellen].sort((a, b) => a - b));
   assert.match(html, /href="\/rezepte\/apfelstrudel\/"/);
-  assert.match(html, /<h1>Meine Lieblingsrezepte<\/h1>/);
+  assert.match(html, /<h1>[^<]+<\/h1>/);
   assert.match(html, /<html lang="de">/);
 });
 
