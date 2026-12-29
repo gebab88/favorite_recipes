@@ -24,7 +24,7 @@ Für eine Springform mit 26 cm Durchmesser
 
 ## Zubereitung
 
-1. Ein Backpapier in den Boden der Springform einspannen. Den Ring der Spring nach Bedarf mit Butter einfetten, jedoch ist dies normalerweise nicht notwendig.
+1. Ein Backpapier in den Boden der Springform einspannen. Den Ring der Springform nach Bedarf mit Butter einfetten, jedoch ist dies normalerweise nicht notwendig.
 
 2. Den Ofen auf 140 Grad Celsius Umluft vorheizen. 
 
@@ -32,7 +32,7 @@ Für eine Springform mit 26 cm Durchmesser
 
 4. Die Masse in die Springform geben und ausbreiten. Nun die Masse mit einem Esslöffel andrücken und für 12 bis 15 Minuten in den Backofen stellen.
 
-5. Alle Zutaten für die Füllung vermengen und verrühren. Zuerst Eier, Zucker, Zitronen und Vanilleschoten. Daraufhin Frischkäse und Schmand hinzugeben. Zuletzt den Esslössel Mehl hinzugeben.  Die Masse auf den vorgebackenen Boden geben und glatt streichen.
+5. Alle Zutaten für die Füllung vermengen und verrühren. Zuerst Eier, Zucker, Zitronen und Vanilleschoten. Daraufhin Frischkäse und Schmand hinzugeben. Zuletzt den Esslöffel Mehl hinzugeben.  Die Masse auf den vorgebackenen Boden geben und glatt streichen.
 
 6. Ein Backblech auf die untere Schiene schieben und die Form daraufstellen. Vorsichtig heißes Wasser auf das Blech gießen und verteilen. Den Kuchen rund 80 Minuten backen.
 

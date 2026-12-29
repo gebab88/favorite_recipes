@@ -72,7 +72,7 @@ a:focus-visible { outline: 3px solid var(--akzent); outline-offset: 3px; }
 }
 
 .rezeptliste a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
-.rezeptliste span { max-width: 40%; color: var(--leise); font-size: 1rem; text-align: right; }
+.rezeptliste span { max-width: 40%; padding: 0.9rem 0; color: var(--leise); font-size: 1rem; text-align: right; }
 
 /* Rezeptseite */
 
